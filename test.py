@@ -1,2 +1,2 @@
 print("vvce")
-print("Namaste india")
+print("Namaste India")
